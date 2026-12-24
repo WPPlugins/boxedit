@@ -1,0 +1,93 @@
+#adminmenu li.boxedit-head {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 18px 12px 6px;
+	pointer-events: none;
+	min-height: 0;
+}
+
+#adminmenu li.boxedit-head.wp-first-item {
+	padding-top: 10px;
+}
+
+#adminmenu li.boxedit-head::before {
+	order: 2;
+	font-size: 12px;
+	line-height: 1.35;
+	font-weight: 600;
+	letter-spacing: 0.01em;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	min-width: 0;
+}
+
+#adminmenu li.boxedit-head::after {
+	content: "";
+	order: 1;
+	flex: none;
+	width: 8px;
+	height: 8px;
+	border-radius: 3px;
+	background: rgba(240, 246, 252, 0.4);
+}
+
+#adminmenu .wp-submenu li.boxedit-fold-child > a {
+	padding-inline-start: 24px;
+}
+
+#adminmenu .wp-submenu li.boxedit-fold-child > a::before {
+	content: "";
+	display: inline-block;
+	width: 6px;
+	height: 1px;
+	margin-inline-end: 6px;
+	vertical-align: middle;
+	background: currentColor;
+	opacity: 0.5;
+}
+
+.folded #adminmenu li.boxedit-head {
+	padding: 0;
+	height: 0;
+	margin: 10px 9px;
+	border-top: 1px solid rgba(240, 246, 252, 0.18);
+}
+
+.folded #adminmenu li.boxedit-head::before,
+.folded #adminmenu li.boxedit-head::after {
+	display: none;
+}
+
+@media only screen and (max-width: 960px) and (min-width: 783px) {
+	.auto-fold #adminmenu li.boxedit-head {
+		padding: 0;
+		height: 0;
+		margin: 10px 9px;
+		border-top: 1px solid rgba(240, 246, 252, 0.18);
+	}
+
+	.auto-fold #adminmenu li.boxedit-head::before,
+	.auto-fold #adminmenu li.boxedit-head::after {
+		display: none;
+	}
+}
+
+@media screen and (max-width: 782px) {
+	#adminmenu li.boxedit-head {
+		padding: 20px 14px 8px;
+	}
+
+	#adminmenu li.boxedit-head::before {
+		font-size: 13px;
+	}
+}
+
+.admin-color-light #adminmenu li.boxedit-head::after {
+	background: rgba(0, 0, 0, 0.25);
+}
+
+.admin-color-light.folded #adminmenu li.boxedit-head {
+	border-top-color: rgba(0, 0, 0, 0.12);
+}

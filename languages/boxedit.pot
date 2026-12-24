@@ -1,0 +1,707 @@
+# Copyright (C) 2026 WalletUp
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: BoxEdit 1.3.3\n"
+"Report-Msgid-Bugs-To: https://walletup.app/boxedit/\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-24T15:22:57+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: boxedit\n"
+
+#. Plugin Name of the plugin
+#: boxedit.php
+msgid "BoxEdit"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: boxedit.php
+msgid "https://walletup.app/boxedit/"
+msgstr ""
+
+#. Description of the plugin
+#: boxedit.php
+msgid "See every admin menu as colorful boxes. Drag, rename, recolor, hide and regroup any of them, including the ones plugins add later."
+msgstr ""
+
+#. Author of the plugin
+#: boxedit.php
+msgid "WalletUp"
+msgstr ""
+
+#. Author URI of the plugin
+#: boxedit.php
+msgid "https://walletup.app/"
+msgstr ""
+
+#: includes/admin.php:9
+#: includes/admin.php:10
+#: includes/admin.php:168
+#: includes/admin.php:504
+#: includes/admin.php:703
+msgid "Your boxes"
+msgstr ""
+
+#: includes/admin.php:11
+#: includes/admin.php:161
+#: includes/admin.php:499
+#: includes/admin.php:577
+msgid "Arrange the menu"
+msgstr ""
+
+#: includes/admin.php:11
+msgid "Arrange"
+msgstr ""
+
+#. translators: %s: name of the company that makes the plugin
+#: includes/admin.php:103
+#, php-format
+msgid "by %s"
+msgstr ""
+
+#: includes/admin.php:144
+msgid "Show the pages inside"
+msgstr ""
+
+#: includes/admin.php:145
+msgid "Hide the pages inside"
+msgstr ""
+
+#: includes/admin.php:152
+#: includes/admin.php:541
+msgid "Show the WordPress menu here"
+msgstr ""
+
+#: includes/admin.php:169
+msgid "Every page of this site, in the boxes of your side menu."
+msgstr ""
+
+#: includes/admin.php:174
+#: includes/admin.php:175
+msgid "Find a page"
+msgstr ""
+
+#: includes/admin.php:176
+msgid "The pages inside each item are showing."
+msgstr ""
+
+#: includes/admin.php:176
+msgid "The pages inside each item are hidden."
+msgstr ""
+
+#: includes/admin.php:180
+msgid "See it as"
+msgstr ""
+
+#: includes/admin.php:180
+msgid "Me"
+msgstr ""
+
+#: includes/admin.php:188
+msgid "Show"
+msgstr ""
+
+#. translators: %s: name of a user role, such as Editor
+#: includes/admin.php:197
+#, php-format
+msgid "This is exactly what someone with the %s role sees, the side menu included. WordPress built it for that role."
+msgstr ""
+
+#: includes/admin.php:198
+#: includes/admin.php:702
+msgid "Back to my own view"
+msgstr ""
+
+#: includes/admin.php:203
+msgid "These boxes show your side menu as it is now, split where it has dividers. Arrange them once and the side menu will match your boxes."
+msgstr ""
+
+#: includes/admin.php:211
+#: includes/render.php:161
+msgid "Menu"
+msgstr ""
+
+#: includes/admin.php:222
+#: includes/admin.php:378
+msgid "(no name)"
+msgstr ""
+
+#. translators: %s: the words someone typed in the search box
+#: includes/admin.php:261
+#, php-format
+msgid "Nothing matches “%s”. Try a shorter word."
+msgstr ""
+
+#: includes/admin.php:267
+msgid "Save the menu"
+msgstr ""
+
+#: includes/admin.php:268
+msgid "Saving…"
+msgstr ""
+
+#: includes/admin.php:269
+msgid "Saved. The side menu now matches your boxes."
+msgstr ""
+
+#: includes/admin.php:270
+msgid "All changes saved"
+msgstr ""
+
+#: includes/admin.php:271
+msgid "Unsaved changes"
+msgstr ""
+
+#: includes/admin.php:272
+msgid "This is your side menu as it is now, split where it has dividers. Save it to make the side menu match your boxes."
+msgstr ""
+
+#: includes/admin.php:273
+msgid "Undo"
+msgstr ""
+
+#: includes/admin.php:274
+msgid "Redo"
+msgstr ""
+
+#: includes/admin.php:275
+msgid "Sort for me"
+msgstr ""
+
+#: includes/admin.php:276
+msgid "Sorted by what each plugin says about itself and by where you put things before. Look it over, then save."
+msgstr ""
+
+#. translators: %s: the reason an item was put in its box
+#: includes/admin.php:278
+#, php-format
+msgid "Why here: %s"
+msgstr ""
+
+#: includes/admin.php:279
+msgid "Add a box"
+msgstr ""
+
+#: includes/admin.php:280
+msgid "New box"
+msgstr ""
+
+#: includes/admin.php:281
+msgctxt "toolbar button"
+msgid "More"
+msgstr ""
+
+#: includes/admin.php:282
+msgid "Start from the WordPress order"
+msgstr ""
+
+#: includes/admin.php:283
+msgid "Put every menu back in the WordPress order, with the original names, icons and colors? Nothing changes on the site until you save."
+msgstr ""
+
+#: includes/admin.php:284
+msgid "Start over"
+msgstr ""
+
+#: includes/admin.php:285
+msgid "Earlier versions"
+msgstr ""
+
+#: includes/admin.php:286
+msgid "No earlier versions yet. Each save keeps the one before it."
+msgstr ""
+
+#: includes/admin.php:287
+msgid "Load"
+msgstr ""
+
+#: includes/admin.php:288
+msgid "Loaded. Save to use it."
+msgstr ""
+
+#: includes/admin.php:289
+msgid "Download a copy"
+msgstr ""
+
+#: includes/admin.php:290
+msgid "Load a copy from a file"
+msgstr ""
+
+#: includes/admin.php:291
+#: includes/ajax.php:103
+msgid "That file is not a BoxEdit copy."
+msgstr ""
+
+#: includes/admin.php:292
+msgid "Go back to the WordPress menu"
+msgstr ""
+
+#: includes/admin.php:293
+msgid "Turn off your boxes and show the WordPress menu again? Your arrangement stays under Earlier versions."
+msgstr ""
+
+#: includes/admin.php:294
+msgid "Show the WordPress menu"
+msgstr ""
+
+#: includes/admin.php:295
+msgid "The side menu is back to the WordPress menu."
+msgstr ""
+
+#: includes/admin.php:296
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin.php:297
+msgid "Close"
+msgstr ""
+
+#: includes/admin.php:298
+msgid "Done"
+msgstr ""
+
+#. translators: %s: item or box name
+#: includes/admin.php:300
+#, php-format
+msgid "Move %s"
+msgstr ""
+
+#. translators: %s: item or box name
+#: includes/admin.php:302
+#, php-format
+msgid "Options for %s"
+msgstr ""
+
+#: includes/admin.php:303
+msgid "Rename"
+msgstr ""
+
+#: includes/admin.php:304
+msgid "Name"
+msgstr ""
+
+#: includes/admin.php:305
+msgid "Change the icon"
+msgstr ""
+
+#: includes/admin.php:306
+msgid "Find an icon"
+msgstr ""
+
+#: includes/admin.php:307
+msgid "Or paste an image address or SVG code"
+msgstr ""
+
+#: includes/admin.php:308
+msgid "Use this image"
+msgstr ""
+
+#: includes/admin.php:309
+msgid "Use the original icon"
+msgstr ""
+
+#: includes/admin.php:310
+msgid "Paste an address that starts with https:// or SVG code that starts with <svg."
+msgstr ""
+
+#: includes/admin.php:311
+msgid "Change the color"
+msgstr ""
+
+#: includes/admin.php:312
+msgid "Same as its box"
+msgstr ""
+
+#: includes/admin.php:313
+msgid "Any color"
+msgstr ""
+
+#: includes/admin.php:314
+msgid "Who sees it"
+msgstr ""
+
+#: includes/admin.php:315
+msgid "Everyone who is allowed to open it"
+msgstr ""
+
+#: includes/admin.php:316
+msgid "Only these roles"
+msgstr ""
+
+#: includes/admin.php:317
+msgid "Nobody: hide it from the side menu"
+msgstr ""
+
+#: includes/admin.php:318
+msgid "This only changes the side menu. The page itself still opens for anyone allowed to use it."
+msgstr ""
+
+#: includes/admin.php:319
+msgid "Hide from the side menu"
+msgstr ""
+
+#: includes/admin.php:320
+msgid "Show in the side menu"
+msgstr ""
+
+#: includes/admin.php:321
+msgid "Move to…"
+msgstr ""
+
+#: includes/admin.php:322
+msgid "Into a box"
+msgstr ""
+
+#: includes/admin.php:323
+msgid "Inside another item"
+msgstr ""
+
+#: includes/admin.php:324
+msgid "Put it back as it was"
+msgstr ""
+
+#: includes/admin.php:325
+msgid "Open the page"
+msgstr ""
+
+#. translators: %s: item name
+#: includes/admin.php:327
+#, php-format
+msgid "Show the pages inside %s"
+msgstr ""
+
+#: includes/admin.php:328
+msgid "Side menu style"
+msgstr ""
+
+#: includes/admin.php:329
+msgid "A titled section"
+msgstr ""
+
+#: includes/admin.php:330
+msgid "The box name shows as a small title above its items."
+msgstr ""
+
+#: includes/admin.php:331
+msgid "A plain divider"
+msgstr ""
+
+#: includes/admin.php:332
+msgid "A thin line separates this box from the one above. No title."
+msgstr ""
+
+#: includes/admin.php:333
+msgid "One menu with everything inside"
+msgstr ""
+
+#: includes/admin.php:334
+msgid "The box becomes one entry in the side menu, and its items open from it."
+msgstr ""
+
+#: includes/admin.php:335
+msgid "Remove this box"
+msgstr ""
+
+#. translators: %s: name of the box that received the items
+#: includes/admin.php:337
+#, php-format
+msgid "Box removed. Its items moved to %s."
+msgstr ""
+
+#: includes/admin.php:338
+msgid "Keep at least one box. Add another box first."
+msgstr ""
+
+#: includes/admin.php:339
+msgid "Box name"
+msgstr ""
+
+#: includes/admin.php:340
+msgid "Rename the box"
+msgstr ""
+
+#: includes/admin.php:341
+msgid "Drag items here"
+msgstr ""
+
+#: includes/admin.php:342
+msgid "New"
+msgstr ""
+
+#: includes/admin.php:343
+msgid "Hidden"
+msgstr ""
+
+#: includes/admin.php:344
+msgid "Some roles"
+msgstr ""
+
+#: includes/admin.php:345
+msgid "Plugin off"
+msgstr ""
+
+#: includes/admin.php:346
+msgid "Not here right now"
+msgstr ""
+
+#: includes/admin.php:347
+msgid "These came from plugins that are switched off. Each one goes back to its place when its plugin is on again."
+msgstr ""
+
+#: includes/admin.php:348
+msgid "Forget them"
+msgstr ""
+
+#: includes/admin.php:349
+msgid "They will be forgotten when you save."
+msgstr ""
+
+#: includes/admin.php:350
+msgid "Side menu preview"
+msgstr ""
+
+#: includes/admin.php:351
+msgid "Preview as"
+msgstr ""
+
+#: includes/admin.php:352
+msgid "Exactly what someone with this role can open, in the order they see it."
+msgstr ""
+
+#. translators: %s: web address
+#: includes/admin.php:354
+#, php-format
+msgid "Someone with this role never sees the admin. They are sent to %s instead."
+msgstr ""
+
+#. translators: %s: list of role names
+#: includes/admin.php:356
+#, php-format
+msgid "Can open this page now: %s."
+msgstr ""
+
+#: includes/admin.php:357
+msgid "No role on this site can open this page."
+msgstr ""
+
+#: includes/admin.php:358
+msgid "Sort it into the right box for me"
+msgstr ""
+
+#: includes/admin.php:359
+msgid "Who can arrange the menu"
+msgstr ""
+
+#: includes/admin.php:360
+msgid "Administrators always can."
+msgstr ""
+
+#: includes/admin.php:361
+msgid "Settings"
+msgstr ""
+
+#: includes/admin.php:362
+msgid "When a plugin adds a new menu"
+msgstr ""
+
+#: includes/admin.php:363
+msgid "Put it next to where WordPress places it"
+msgstr ""
+
+#. translators: %s: box name
+#: includes/admin.php:365
+#, php-format
+msgid "Put it in “%s”"
+msgstr ""
+
+#: includes/admin.php:366
+msgid "Color the side menu icons and titles"
+msgstr ""
+
+#: includes/admin.php:367
+msgid "Show BoxEdit in the top toolbar"
+msgstr ""
+
+#: includes/admin.php:368
+msgid "Open your boxes right after signing in"
+msgstr ""
+
+#. translators: 1: item name, 2: box name
+#: includes/admin.php:370
+#, php-format
+msgid "%1$s moved to %2$s."
+msgstr ""
+
+#. translators: 1: box name, 2: its new position, 3: number of boxes
+#: includes/admin.php:372
+#, php-format
+msgid "The %1$s box is now number %2$s of %3$s."
+msgstr ""
+
+#. translators: 1: item name, 2: name of the item it went into
+#: includes/admin.php:374
+#, php-format
+msgid "%1$s is now inside %2$s."
+msgstr ""
+
+#. translators: %s: reason given by the server
+#: includes/admin.php:376
+#, php-format
+msgid "Saving did not work: %s"
+msgstr ""
+
+#: includes/admin.php:377
+msgid "Saving did not work. Check your connection, then press Save the menu again."
+msgstr ""
+
+#: includes/admin.php:379
+msgid "BoxEdit always stays in your menu, so you can come back here."
+msgstr ""
+
+#: includes/admin.php:380
+msgid "To move without dragging, focus a handle and press the arrow keys."
+msgstr ""
+
+#: includes/admin.php:381
+msgid "See your boxes"
+msgstr ""
+
+#. translators: %s: original menu name
+#: includes/admin.php:383
+#, php-format
+msgid "was %s"
+msgstr ""
+
+#: includes/admin.php:384
+msgid "You have unsaved changes. Leave anyway?"
+msgstr ""
+
+#: includes/admin.php:495
+#: includes/ajax.php:11
+msgid "You are not allowed to arrange the menu."
+msgstr ""
+
+#: includes/admin.php:500
+msgid "Drag pages between boxes, rename them and choose who sees them. Nothing changes until you save."
+msgstr ""
+
+#: includes/admin.php:510
+msgid "Arranging the menu needs JavaScript. Turn it on in your browser, then reload this page."
+msgstr ""
+
+#: includes/admin.php:529
+msgid "Boxes"
+msgstr ""
+
+#: includes/admin.php:531
+msgid "See every page of your site in boxes"
+msgstr ""
+
+#: includes/admin.php:586
+msgid "BoxEdit is paused on this page, so the side menu shows the WordPress menu. Leave the page to bring your boxes back."
+msgstr ""
+
+#. translators: 1: name of a user role, 2: web address they are sent to
+#: includes/admin.php:698
+#, php-format
+msgid "Someone with the %1$s role never sees the admin. They are sent to %2$s instead."
+msgstr ""
+
+#: includes/ajax.php:7
+msgid "This page has expired. Reload it and try again."
+msgstr ""
+
+#: includes/ajax.php:15
+msgid "The database did not accept the menu."
+msgstr ""
+
+#: includes/ajax.php:28
+msgid "The menu arrived empty. Reload the page and try again."
+msgstr ""
+
+#: includes/ajax.php:81
+msgid "That version is no longer kept."
+msgstr ""
+
+#: includes/layout.php:381
+msgid "Home"
+msgstr ""
+
+#: includes/layout.php:389
+msgid "Content"
+msgstr ""
+
+#: includes/layout.php:396
+msgid "Pictures and media"
+msgstr ""
+
+#: includes/layout.php:403
+msgid "People and messages"
+msgstr ""
+
+#: includes/layout.php:410
+msgid "Shop and money"
+msgstr ""
+
+#: includes/layout.php:417
+msgid "Visitors and search engines"
+msgstr ""
+
+#: includes/layout.php:424
+msgid "Look and design"
+msgstr ""
+
+#: includes/layout.php:431
+msgid "Settings and tools"
+msgstr ""
+
+#: includes/layout.php:439
+msgctxt "box name"
+msgid "More"
+msgstr ""
+
+#: includes/learn.php:268
+msgid "You put it here before."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/learn.php:277
+#, php-format
+msgid "You keep the other menus of %s here."
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/learn.php:277
+msgid "You keep the other menus of the same plugin here."
+msgstr ""
+
+#: includes/learn.php:291
+msgid "Menus like it are in this box."
+msgstr ""
+
+#. translators: %s: words the plugin uses to describe itself
+#: includes/learn.php:298
+#, php-format
+msgid "Its plugin describes itself as: %s."
+msgstr ""
+
+#: includes/learn.php:300
+msgid "From what its plugin or post type says it does."
+msgstr ""
+
+#: includes/learn.php:302
+msgid "From its name and address."
+msgstr ""
+
+#: includes/learn.php:304
+msgid "Nothing about it fits another box."
+msgstr ""
+
+#: includes/store.php:215
+msgid "Profile"
+msgstr ""
